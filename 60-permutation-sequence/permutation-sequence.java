@@ -13,14 +13,12 @@ class Solution {
             return p;
         }
 
-        int i = 1;
+        int i = 0;
         int j = 0;
         int fact = fact(up.length()-1);
         while(j < k){
-            j = fact*i;
-            if(j < k){
-                i++;
-            }
+            j = fact*(i+1);
+            i++;
         }
 
         k -= fact*(i-1);
